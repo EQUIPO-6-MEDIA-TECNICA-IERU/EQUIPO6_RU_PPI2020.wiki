@@ -1,0 +1,1 @@
+![Diagrama espina de pecado](blob:https://web.whatsapp.com/ffc5b4f0-b80e-4487-96ef-a784c3f044eb)
