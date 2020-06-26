@@ -1,3 +1,9 @@
+
+
+
+
+
+
 **Nombre:** Núcleo familiar 
 
 **Función:** Usuario 
@@ -6,7 +12,7 @@
 
 **Rol en el sistema:** Persona que utilizara el sistema en caso de necesitar información  
 
-**Contacto: **	
+**Contacto:**	
 
 **Responsabilidades:** Acceder a la plataforma cada vez que se encentre dudoso o sufra de algún abuso y quiera encontrar ayuda.
 
