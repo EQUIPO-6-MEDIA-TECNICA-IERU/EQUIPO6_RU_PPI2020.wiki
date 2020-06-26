@@ -1,1 +1,1 @@
-![Diagrama espina de pecado](blob:https://web.whatsapp.com/ffc5b4f0-b80e-4487-96ef-a784c3f044eb)
+![Diagrama espina de pescado](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/espina%20de%20pescado.PNG)
