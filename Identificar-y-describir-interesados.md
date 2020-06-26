@@ -1,4 +1,4 @@
-
+![Interesados ](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/interesados.PNG)
 
 
 
