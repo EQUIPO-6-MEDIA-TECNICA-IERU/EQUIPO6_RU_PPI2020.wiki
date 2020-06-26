@@ -1,1 +1,1 @@
-![Tablero visión del producto](blob:https://web.whatsapp.com/76b2a840-9b6f-42d2-a4de-83aad6a54919)
+![](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/tablero%20vision.PNG)
