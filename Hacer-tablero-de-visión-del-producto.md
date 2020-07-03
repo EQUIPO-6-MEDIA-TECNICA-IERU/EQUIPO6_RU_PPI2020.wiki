@@ -1,2 +1,1 @@
-![](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/tablero%20vision.PNG)
-![](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/vision%20%232.PNG)
+![Parte #1](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/EQUIPO6_RU_PPI2020/blob/master/Cuadro%20%231.PNG)
