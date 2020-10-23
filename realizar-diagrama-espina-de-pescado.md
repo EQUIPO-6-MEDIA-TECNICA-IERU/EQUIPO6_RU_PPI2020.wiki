@@ -1,1 +1,1 @@
-![Diagrama espina de pescado](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/equipo6_ru_ppi2020/blob/master/espina%20de%20pescado.PNG)
+![](https://github.com/garcialopezj445/imagenes-ppi/blob/main/espina%20de%20pescado.PNG)
