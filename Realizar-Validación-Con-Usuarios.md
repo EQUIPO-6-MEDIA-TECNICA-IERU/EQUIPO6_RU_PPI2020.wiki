@@ -1,2 +1,2 @@
-![Parte #1](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/EQUIPO6_RU_PPI2020/blob/master/Cuadrante%20%231.1.PNG)
-![Parte #2 ](https://github.com/EQUIPO-6-MEDIA-TECNICA-IERU/EQUIPO6_RU_PPI2020/blob/master/Cuadrante%20%231.2.PNG)
+![](https://github.com/garcialopezj445/imagenes-ppi/blob/main/Cuadrante%20%231.1.PNG)
+![](https://github.com/garcialopezj445/imagenes-ppi/blob/main/Cuadrante%20%231.2.PNG)
