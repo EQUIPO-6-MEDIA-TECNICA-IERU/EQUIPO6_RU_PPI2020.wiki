@@ -1,0 +1,1 @@
+![diagrama entidad-relación](https://github.com/garcialopezj445/imagenes-ppi/blob/main/mapa%20entidad%20relaci%C3%B3n.PNG)
