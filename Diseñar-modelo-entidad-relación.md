@@ -4,4 +4,4 @@
 ***
 
 ***
-![](https://github.com/garcialopezj445/imagenes-ppi/blob/main/Modelo%20Relacional.png)
+![](https://github.com/garcialopezj445/imagenes-ppi/blob/main/Relacional.png)
